@@ -10,7 +10,11 @@
   * Biografía:
 José Nicolás Álvarez Mesa es un estudiante de Ingeniería de Sistemas de la Universidad Javeriana de sexto semestre apasionado por la tecnología y la innovación. Desde pequeño ha tenido un amplio gusto y convicción por los deportes tales como el futbol el taekwondo, el ciclismo etc. Su interés principal radica en el buen uso de las TI para ayudar en soluciones integras hacia las personas.
 
+
+
 * ### Juan Daniel Córdoba
+![image](https://github.com/user-attachments/assets/56b639f5-2ded-445f-8499-d4aa22b4adf8)
+
   * Biografía:
 Juan Daniel Córdoba es un estudiante de octavo semestre de la pontificia javeriana con habilidades en c++/java/python, en sus tiempos libres entrena o hace cursos de de programación. Bueno en los deportes y en los videojuegos, también práctica algunos deportes de contacto como boxeo o taekwondo, también puede usar varios instrumentos musicales tales como el clarinete, el saxofón, la guitarra y el piano.
 

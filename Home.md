@@ -5,7 +5,7 @@
   * Biografía:
 Julián Camilo Pérez Gómez es un joven estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana, nació el 12 de Diciembre del 2005, es apasionado por el mundo de la tecnología, con habilidades en C++ y java, en sus tiempos libres disfruta de practicar deportes como futbol, natación y ciclismo, también gusta mucho de compartir tiempo con amigos y familiares
 
-![Imagen de WhatsApp 2024-09-02 a las 12 50 33_3244f2b9](https://github.com/user-attachments/assets/035851b4-e481-4b63-a1fc-9e9242f6c9b7)
+![Imagen de WhatsApp 2024-09-02 a las 12 50 33_3244f2b9](https://github.com/user-attachments/assets/035851b4-e481-4b63-a1fc-9e9242f6c9b7) width="500"/>
 
 
 
